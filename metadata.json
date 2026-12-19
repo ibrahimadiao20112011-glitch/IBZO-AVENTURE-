@@ -1,0 +1,6 @@
+{
+  "name": "Vallée des Cimes",
+  "description": "Jeu de guerre et de survie en 3D dans les montagnes avec lac, village, chevaux sauvages à attraper, faune complète et sorcières attaquant la nuit.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
